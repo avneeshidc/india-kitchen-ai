@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Light — warm cream, WCAG AA+ body text on surface */
+:root {
+  --bg: #faf7f2;
+  --bg-elevated: #ffffff;
+  --bg-muted: #f3ede4;
+  --fg: #1c1412;
+  --fg-muted: #5c4a42;
+  --fg-subtle: #7a665c;
+  --border: #e8ddd0;
+  --border-strong: #d4c4b0;
+  --accent: #b45309;
+  --accent-hover: #92400e;
+  --accent-soft: #fff4e6;
+  --accent-fg: #ffffff;
+  --success: #166534;
+  --map-fill: #edd9c4;
+  --map-hover: #ea580c;
+  --map-selected: #c2410c;
+  --map-dim: #e8dfd4;
+  --map-stroke: #a68b6f;
+  --map-stroke-strong: #6b5344;
+  --map-coast: #8b6914;
+  --shadow: 0 1px 2px rgb(28 20 18 / 0.04), 0 8px 24px rgb(28 20 18 / 0.06);
+  --shadow-lg: 0 4px 6px rgb(28 20 18 / 0.05), 0 20px 40px rgb(28 20 18 / 0.08);
+}
+
+/* Dark — cozy night kitchen, AAA body on surface */
+.dark {
+  --bg: #12100e;
+  --bg-elevated: #1c1916;
+  --bg-muted: #252119;
+  --fg: #f5f0eb;
+  --fg-muted: #c4b5a8;
+  --fg-subtle: #9a8b7e;
+  --border: #2e2924;
+  --border-strong: #3d362f;
+  --accent: #fb923c;
+  --accent-hover: #fdba74;
+  --accent-soft: #2a2218;
+  --accent-fg: #1c1412;
+  --success: #4ade80;
+  --map-fill: #3d352c;
+  --map-hover: #fb923c;
+  --map-selected: #fdba74;
+  --map-dim: #252019;
+  --map-stroke: #6b5d4f;
+  --map-stroke-strong: #c4b5a8;
+  --map-coast: #fdba74;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.2), 0 8px 24px rgb(0 0 0 / 0.35);
+  --shadow-lg: 0 4px 6px rgb(0 0 0 / 0.25), 0 20px 40px rgb(0 0 0 / 0.45);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-muted: var(--bg-muted);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-fg: var(--accent-fg);
+  --font-sans: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 25%, transparent);
+  color: var(--fg);
+}
